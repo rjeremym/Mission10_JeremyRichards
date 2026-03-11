@@ -1,0 +1,7 @@
+# Backend
+backend/**/bin/
+backend/**/obj/
+backend/**/.vs/
+
+# Frontend (in case node_modules is at root)
+node_modules/

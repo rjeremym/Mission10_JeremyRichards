@@ -1,0 +1,11 @@
+@Mission10_JeremyRichards_HostAddress = https://localhost:5000
+
+GET {{Mission10_JeremyRichards_HostAddress}}/Bowlers
+Accept: application/json
+
+###
+
+GET {{Mission10_JeremyRichards_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
